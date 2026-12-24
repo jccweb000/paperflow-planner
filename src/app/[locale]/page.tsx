@@ -47,7 +47,7 @@ export default async function HomePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 pt-8 pb-10 space-y-14">
+      <div className="print-reset-wrapper max-w-[1360px] mx-auto px-4 sm:px-6 pt-8 pb-10 space-y-14">
         {/* Compact Hero */}
         <section className="no-print flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl space-y-2.5">

@@ -283,7 +283,7 @@ export function PlannerWorkspace({
       </div>
 
       {/* Main Studio Body */}
-      <div className="flex min-h-[680px]">
+      <div className="flex min-h-[680px] print-studio-body">
         {/* Desktop Sidebar */}
         <div className="no-print hidden lg:block w-[290px] xl:w-[310px] shrink-0 border-r border-stone-200/80 bg-[#FCFBF9] p-5">
           {sidebarContent}

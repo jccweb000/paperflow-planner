@@ -64,6 +64,10 @@
 }
 
 /* Native vector print isolation */
+@page {
+  margin: 0;
+}
+
 @media print {
   html,
   body {
@@ -71,13 +75,41 @@
     margin: 0 !important;
     padding: 0 !important;
     width: 100% !important;
-    height: auto !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
+    min-height: 0 !important;
+    display: block !important;
+    overflow: hidden !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
 
+  main {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    overflow: hidden !important;
+  }
+
   .no-print {
     display: none !important;
+  }
+
+  .print-reset-wrapper {
+    max-width: none !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow: hidden !important;
+  }
+
+  .print-reset-wrapper > * {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
   }
 
   .print-only-container {
@@ -85,30 +117,54 @@
     padding: 0 !important;
     margin: 0 !important;
     border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
     display: block !important;
+    overflow: hidden !important;
+  }
+
+  .print-studio-body {
+    display: block !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
   }
 
   #printable-sheet-stage {
-    width: auto !important;
-    height: auto !important;
+    width: 100% !important;
+    height: 100% !important;
     transform: none !important;
     margin: 0 !important;
     padding: 0 !important;
+    position: static !important;
+    overflow: hidden !important;
   }
 
   #printable-sheet-scaler {
     transform: none !important;
     width: 100% !important;
-    height: auto !important;
+    height: 100% !important;
     box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
   }
 
   #printable-sheet {
     width: 100% !important;
-    max-width: none !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    box-sizing: border-box !important;
     box-shadow: none !important;
     border-radius: 0 !important;
     margin: 0 !important;
+    overflow: hidden !important;
     break-inside: avoid;
     page-break-after: avoid;
     page-break-inside: avoid;

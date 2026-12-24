@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { sendGAEvent } from "@next/third-parties/google";
 import { track } from "@vercel/analytics";
 import { Download, Loader2, Printer } from "lucide-react";
@@ -38,9 +38,8 @@ export function ExportActions({
     }
   };
 
-  const handlePrint = () => {
-    trackExport("print_sheet");
-    const dim = PAPER_DIMENSIONS[paper];
+  const syncPrintPageStyle = (targetPaper: PaperSize) => {
+    const dim = PAPER_DIMENSIONS[targetPaper];
     let styleTag = document.getElementById("paperflow-print-page") as HTMLStyleElement | null;
     if (!styleTag) {
       styleTag = document.createElement("style");
@@ -48,7 +47,15 @@ export function ExportActions({
       document.head.appendChild(styleTag);
     }
     styleTag.textContent = `@page { size: ${dim.cssPage}; margin: 0; }`;
+  };
 
+  useEffect(() => {
+    syncPrintPageStyle(paper);
+  }, [paper]);
+
+  const handlePrint = () => {
+    trackExport("print_sheet");
+    syncPrintPageStyle(paper);
     window.print();
   };
 

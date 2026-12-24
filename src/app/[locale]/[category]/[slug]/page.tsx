@@ -66,7 +66,7 @@ export default async function TemplateLandingPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 pt-6 pb-10">
+      <div className="print-reset-wrapper max-w-[1360px] mx-auto px-4 sm:px-6 pt-6 pb-10">
         {/* Compact Breadcrumb + H1 Header so Workspace Stays Above the Fold */}
         <header className="no-print mb-6 space-y-2.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
