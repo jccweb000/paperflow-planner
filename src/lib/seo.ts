@@ -6,6 +6,13 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://planner.kintocraft.com"
 ).replace(/\/+$/, "");
 
+const DEFAULT_OG_IMAGE = {
+  url: `${SITE_URL}/opengraph-image.png`,
+  width: 1200,
+  height: 630,
+  alt: `${BRAND_FULL_NAME} — Free Printable Daily Planners & Habit Trackers`,
+};
+
 export function buildAlternates(locale: Locale, pathWithoutLocale: string): Metadata["alternates"] {
   const normalizedPath = pathWithoutLocale.startsWith("/")
     ? pathWithoutLocale
@@ -42,11 +49,13 @@ export function buildHomeMetadata(locale: Locale): Metadata {
       siteName: BRAND_FULL_NAME,
       locale: locale === "zh" ? "zh_CN" : "en_US",
       type: "website",
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   };
 }
@@ -70,6 +79,13 @@ export function buildCategoryMetadata(locale: Locale, category: EngineType): Met
       siteName: BRAND_FULL_NAME,
       locale: locale === "zh" ? "zh_CN" : "en_US",
       type: "website",
+      images: [DEFAULT_OG_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   };
 }
@@ -91,11 +107,13 @@ export function buildTemplateMetadata(locale: Locale, template: TemplateDefiniti
       siteName: BRAND_FULL_NAME,
       locale: locale === "zh" ? "zh_CN" : "en_US",
       type: "article",
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: copy.metaDescription,
+      images: [DEFAULT_OG_IMAGE.url],
     },
   };
 }

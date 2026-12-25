@@ -14,7 +14,7 @@
 - **High-density scheduling:** Need strict 15-minute slots from 6:00 AM to 9:00 PM? PaperFlow automatically splits 30+ slots into a clean two-column timeline that fits mathematically onto one A4 or US Letter page without overflowing onto a messy second page.
 
 ### 2. Printable Habit Tracking & 75 Hard / 100-Day Challenges
-- **Try it live:** [30-Day Habit Tracker Matrix](https://planner.kintocraft.com/en/habit-tracker/30-day-habit-grid) · [75 Hard Challenge Tracker](https://planner.kintocraft.com/en/habit-tracker/75-hard-challenge) · [100-Day Milestone Grid](https://planner.kintocraft.com/en/habit-tracker/100-day-challenge-grid)
+- **Try it live:** [30-Day Habit Tracker Matrix](https://planner.kintocraft.com/en/habit-tracker/30-day-habit-grid) · [75 Hard Challenge Tracker](https://planner.kintocraft.com/en/habit-tracker/75-hard-challenge-checklist) · [100-Day Milestone Grid](https://planner.kintocraft.com/en/habit-tracker/100-day-goal-challenge)
 - **Scenario:** Keeping a physical habit grid taped to a fridge or desk dramatically increases follow-through compared to buried mobile apps. PaperFlow lets you switch between 30-day matrices, weekly family routines, 75 Hard non-negotiable rule trackers, and 100-day milestone grids—customize row counts (5–14 habits), pick circles, squares, or stars, optionally prefill recurring habits on screen, and export a clean, watermark-free PDF in one click.
 
 ---
